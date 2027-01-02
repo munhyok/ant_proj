@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ant_interfaces</name>
+  <version>0.1.0</version>
+  <description>ANT 프로젝트 공용 ROS 2 인터페이스 패키지 (FollowAndVerify 액션, 각반 후보, ArUco 요청/응답)</description>
+  <maintainer email="hv-04@example.com">장태원</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- 빌드 시스템: .msg / .action 생성을 위해 ament_cmake 사용 -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+
+  <!-- .msg / .action 파일 내부에서 참조하는 표준 메시지 패키지들 -->
+  <depend>std_msgs</depend>
+  <depend>builtin_interfaces</depend>
+  <depend>sensor_msgs</depend>
+  <depend>action_msgs</depend>
+
+  <!-- 생성된 메시지를 런타임에 불러오기 위해 필요한 패키지 -->
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <!-- ROS 2 메시지 인터페이스 패키지임을 선언 -->
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
